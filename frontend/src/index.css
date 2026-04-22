@@ -1,0 +1,305 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   VeriText AI – Global Design System
+   ============================================ */
+
+/* --- Base Layer --- */
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    transition: background-color 0.4s ease, color 0.4s ease;
+  }
+
+  /* Dark mode defaults - Sleek Graphite & Indigo */
+  body.dark {
+    background-color: #0a0a1a;
+    color: #f1f1f1;
+  }
+
+  /* Light mode defaults - Soft Paper & Rhino */
+  body.light {
+    background-color: #fbfbfc;
+    color: #1e293b;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .dark ::-webkit-scrollbar-thumb {
+    background: rgba(108, 99, 255, 0.3);
+    border-radius: 4px;
+  }
+
+  .light ::-webkit-scrollbar-thumb {
+    background: rgba(43, 43, 95, 0.2);
+    border-radius: 4px;
+  }
+}
+
+/* --- Component Layer: Glassmorphism --- */
+@layer components {
+  /* Primary glassmorphism card */
+  .glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .light .glass {
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 10px 40px rgba(15, 23, 42, 0.05);
+  }
+
+  /* Glass card with hover lift */
+  .glass-hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 48px rgba(108, 99, 255, 0.15);
+    border-color: rgba(108, 99, 255, 0.3);
+  }
+
+  .light .glass-hover:hover {
+    box-shadow: 0 16px 48px rgba(43, 43, 95, 0.12);
+    border-color: rgba(43, 43, 95, 0.15);
+  }
+
+  /* Stronger glass for navbars / overlays */
+  .glass-strong {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+  }
+
+  .light .glass-strong {
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(43, 43, 95, 0.1);
+    box-shadow: 0 4px 24px rgba(43, 43, 95, 0.06);
+  }
+
+  /* Accent glow button */
+  .btn-glow {
+    background: linear-gradient(135deg, #6C63FF, #8B84FF);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 16px rgba(108, 99, 255, 0.3);
+  }
+
+  .btn-glow:hover {
+    box-shadow: 0 6px 24px rgba(108, 99, 255, 0.5);
+    transform: translateY(-2px);
+  }
+
+  .btn-glow:active {
+    transform: translateY(0);
+  }
+
+  /* Secondary outline button */
+  .btn-outline {
+    background: transparent;
+    border: 1.5px solid rgba(108, 99, 255, 0.5);
+    color: #6C63FF;
+    padding: 0.75rem 1.5rem;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .btn-outline:hover {
+    background: rgba(108, 99, 255, 0.1);
+    border-color: #6C63FF;
+  }
+
+  /* Input field styling */
+  .input-glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+    color: inherit;
+    font-family: inherit;
+    font-size: 0.95rem;
+    width: 100%;
+    transition: all 0.3s ease;
+    outline: none;
+  }
+
+  .light .input-glass {
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(43, 43, 95, 0.12);
+  }
+
+  .input-glass:focus {
+    border-color: rgba(108, 99, 255, 0.5);
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.1);
+  }
+
+  .input-glass::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+  }
+
+  .light .input-glass::placeholder {
+    color: rgba(43, 43, 95, 0.35);
+  }
+
+  /* Textarea variant */
+  .textarea-glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 1rem;
+    color: inherit;
+    font-family: inherit;
+    font-size: 0.95rem;
+    width: 100%;
+    min-height: 160px;
+    resize: vertical;
+    transition: all 0.3s ease;
+    outline: none;
+  }
+
+  .light .textarea-glass {
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(43, 43, 95, 0.12);
+  }
+
+  .textarea-glass:focus {
+    border-color: rgba(108, 99, 255, 0.5);
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.1);
+  }
+
+  .textarea-glass::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+  }
+
+  .light .textarea-glass::placeholder {
+    color: rgba(43, 43, 95, 0.35);
+  }
+}
+
+/* --- Utility Layer: Special effects --- */
+@layer utilities {
+  /* Gradient text */
+  .text-gradient {
+    background: linear-gradient(135deg, #6C63FF, #a78bfa, #6C63FF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    background-size: 200% auto;
+  }
+
+  /* Animated gradient text */
+  .text-gradient-animate {
+    background: linear-gradient(135deg, #6C63FF, #a78bfa, #ec4899, #6C63FF);
+    background-size: 300% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradientShift 4s ease infinite;
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% center; }
+    50% { background-position: 100% center; }
+    100% { background-position: 0% center; }
+  }
+
+  /* Subtle gradient background */
+  .bg-gradient-dark {
+    background: linear-gradient(135deg, #0d0d24 0%, #1a1040 50%, #0d0d24 100%);
+  }
+
+  .bg-gradient-light {
+    background: linear-gradient(135deg, #f5f0e8 0%, #ede4d4 50%, #f5f0e8 100%);
+  }
+
+  /* Page container */
+  .page-container {
+    min-height: 100vh;
+    padding: 6rem 1.5rem 2rem;
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+
+  /* Flip card for flashcards */
+  .flip-card {
+    perspective: 1000px;
+  }
+
+  .flip-card-inner {
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    transform-style: preserve-3d;
+  }
+
+  .flip-card-inner.flipped {
+    transform: rotateY(180deg);
+  }
+
+  .flip-card-front,
+  .flip-card-back {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+
+  .flip-card-back {
+    transform: rotateY(180deg);
+  }
+}
+
+/* --- Animations --- */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 8px rgba(108, 99, 255, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 24px rgba(108, 99, 255, 0.5);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2s ease-in-out infinite;
+}
+
+/* Particle canvas background */
+#particle-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}

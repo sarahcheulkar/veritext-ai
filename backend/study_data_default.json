@@ -1,0 +1,313 @@
+{
+  "quizzes": [
+    {
+      "timestamp": "2026-04-15T10:30:00",
+      "score": 85,
+      "total_questions": 10,
+      "correct_answers": 8,
+      "difficulty": "medium",
+      "topic": "Neural Networks"
+    },
+    {
+      "timestamp": "2026-04-17T14:20:00",
+      "score": 90,
+      "total_questions": 10,
+      "correct_answers": 9,
+      "difficulty": "hard",
+      "topic": "Transformers"
+    },
+    {
+      "timestamp": "2026-04-18T16:45:00",
+      "score": 75,
+      "total_questions": 10,
+      "correct_answers": 7,
+      "difficulty": "easy",
+      "topic": "Machine Learning"
+    },
+    {
+      "timestamp": "2026-04-20T09:15:00",
+      "score": 95,
+      "total_questions": 10,
+      "correct_answers": 9,
+      "difficulty": "medium",
+      "topic": "Computer Vision"
+    },
+    {
+      "timestamp": "2026-04-21T07:29:59.868299",
+      "score": 0.0,
+      "total_questions": 3,
+      "correct_answers": 0,
+      "difficulty": "medium",
+      "topic": "General"
+    },
+    {
+      "timestamp": "2026-04-21T07:55:09.803008",
+      "score": 33.0,
+      "total_questions": 3,
+      "correct_answers": 1,
+      "difficulty": "medium",
+      "topic": "General"
+    },
+    {
+      "timestamp": "2026-04-21T10:57:31.212696",
+      "score": 100.0,
+      "total_questions": 2,
+      "correct_answers": 2,
+      "difficulty": "medium",
+      "topic": "General"
+    },
+    {
+      "timestamp": "2026-04-21T10:57:50.173750",
+      "score": 0.0,
+      "total_questions": 2,
+      "correct_answers": 0,
+      "difficulty": "easy",
+      "topic": "General"
+    },
+    {
+      "timestamp": "2026-04-21T10:58:05.623320",
+      "score": 50.0,
+      "total_questions": 2,
+      "correct_answers": 1,
+      "difficulty": "easy",
+      "topic": "General"
+    },
+    {
+      "timestamp": "2026-04-21T10:58:30.806227",
+      "score": 0.0,
+      "total_questions": 2,
+      "correct_answers": 0,
+      "difficulty": "easy",
+      "topic": "General"
+    },
+    {
+      "timestamp": "2026-04-21T10:58:54.308795",
+      "score": 0.0,
+      "total_questions": 2,
+      "correct_answers": 0,
+      "difficulty": "easy",
+      "topic": "General"
+    },
+    {
+      "timestamp": "2026-04-21T10:59:06.555792",
+      "score": 0.0,
+      "total_questions": 1,
+      "correct_answers": 0,
+      "difficulty": "easy",
+      "topic": "General"
+    },
+    {
+      "timestamp": "2026-04-21T10:59:17.639481",
+      "score": 0.0,
+      "total_questions": 1,
+      "correct_answers": 0,
+      "difficulty": "easy",
+      "topic": "General"
+    },
+    {
+      "timestamp": "2026-04-21T11:36:44.613011",
+      "score": 50.0,
+      "total_questions": 2,
+      "correct_answers": 1,
+      "difficulty": "medium",
+      "topic": "General"
+    },
+    {
+      "timestamp": "2026-04-21T11:37:00.721871",
+      "score": 0.0,
+      "total_questions": 1,
+      "correct_answers": 0,
+      "difficulty": "medium",
+      "topic": "General"
+    }
+  ],
+  "flashcard_sessions": [
+    {
+      "timestamp": "2026-04-16T11:00:00",
+      "cards_studied": 25,
+      "cards_known": 22,
+      "topic": "Linear Algebra",
+      "duration_minutes": 15
+    },
+    {
+      "timestamp": "2026-04-18T12:30:00",
+      "cards_studied": 40,
+      "cards_known": 35,
+      "topic": "Calculus",
+      "duration_minutes": 30
+    },
+    {
+      "timestamp": "2026-04-19T14:00:00",
+      "cards_studied": 15,
+      "cards_known": 15,
+      "topic": "Python Fundamentals",
+      "duration_minutes": 10
+    },
+    {
+      "timestamp": "2026-04-21T07:29:13.422715",
+      "cards_studied": 9,
+      "cards_known": 9,
+      "topic": "General",
+      "duration_minutes": 0
+    }
+  ],
+  "analyses": [
+    {
+      "timestamp": "2026-04-15T10:25:00",
+      "type": "text_analysis"
+    },
+    {
+      "timestamp": "2026-04-17T14:15:00",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-19T13:50:00",
+      "type": "humanize"
+    },
+    {
+      "timestamp": "2026-04-21T07:07:12.859240",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T07:12:35.103396",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T07:26:01.017654",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T07:52:20.717989",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T09:23:39.278964",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T09:24:33.617295",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T09:26:00.531928",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T09:26:49.956746",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T09:28:30.306246",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T09:28:44.563602",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T09:29:13.615229",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T09:35:19.113910",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T09:45:15.487791",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T09:52:31.374064",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T09:57:31.053455",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T10:13:06.169774",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T10:15:20.730827",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T10:33:50.486380",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T10:51:55.143864",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T11:00:44.635797",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T11:24:45.153204",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T11:29:14.897631",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T11:30:12.681040",
+      "type": "pdf_upload"
+    },
+    {
+      "timestamp": "2026-04-21T11:31:42.885132",
+      "type": "pdf_upload"
+    }
+  ],
+  "goals": [
+    {
+      "id": 1,
+      "title": "Finish Deep Learning Module",
+      "description": "Complete all labs and quizzes",
+      "target_date": "2026-04-25",
+      "completed": true,
+      "created_at": "2026-04-10T08:00:00",
+      "completed_at": "2026-04-19T17:00:00"
+    },
+    {
+      "id": 2,
+      "title": "Master Transformers Architecture",
+      "description": "Explain Attention mechanism clearly",
+      "target_date": "2026-04-22",
+      "completed": true,
+      "created_at": "2026-04-15T09:00:00",
+      "completed_at": "2026-04-21T09:22:17.584447"
+    },
+    {
+      "id": 3,
+      "title": "Study for Final Exams",
+      "description": "Review all AI notes",
+      "target_date": "2026-05-01",
+      "completed": false,
+      "created_at": "2026-04-20T10:00:00"
+    },
+    {
+      "id": 4,
+      "title": "do maths",
+      "description": "",
+      "target_date": "",
+      "completed": true,
+      "created_at": "2026-04-21T07:30:36.317932",
+      "completed_at": "2026-04-21T07:30:38.748621"
+    },
+    {
+      "id": 5,
+      "title": "eat pizza",
+      "description": "",
+      "target_date": "",
+      "completed": false,
+      "created_at": "2026-04-21T09:22:26.224612"
+    }
+  ],
+  "study_streak": 6,
+  "last_study_date": "2026-04-21",
+  "total_study_time": 240,
+  "created_at": "2026-04-01T12:00:00"
+}
